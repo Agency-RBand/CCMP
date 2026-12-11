@@ -48,7 +48,10 @@
       "description": "Cookies that are temporarily disabled and will not be activated until the user gives explicit consent for their use."
     }
   },
-  "blockedNoticeText": "Blocked without cookie consent:",
+  "tabBlocked": "Blocked",
+  "blockedIntro": "Until you give consent, the site does not load third-party services and deletes their cookies. Some features may not work. To enable them, click “Accept”.",
+  "blockedServicesTitle": "Services",
+  "blockedCookiesTitle": "Cookies",
   "blockedUnknown": "third-party service",
   "blockedServices": {
     "mc.yandex": "Yandex Metrica",

@@ -48,7 +48,10 @@
       "description": "Cookie koji su privremeno onemogućeni i neće biti aktivirani dok korisnik ne da izričitu saglasnost za njihovu upotrebu."
     }
   },
-  "blockedNoticeText": "Blokirano bez saglasnosti za kolačiće:",
+  "tabBlocked": "Blokirano",
+  "blockedIntro": "Dok ne date saglasnost, sajt ne učitava usluge trećih strana i briše njihove kolačiće. Zbog toga neke funkcije možda neće raditi. Da biste ih uključili, kliknite „Prihvati“.",
+  "blockedServicesTitle": "Usluge",
+  "blockedCookiesTitle": "Kolačići",
   "blockedUnknown": "usluga treće strane",
   "blockedServices": {
     "mc.yandex": "Yandex Metrica",
