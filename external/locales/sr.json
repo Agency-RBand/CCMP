@@ -49,12 +49,9 @@
     }
   },
   "tabBlocked": "Blokirano",
-  "blockedIntro": "Dok ne date saglasnost, sajt ne učitava usluge trećih strana i briše kolačiće. Zbog toga neke funkcije možda neće raditi. Da biste ih uključili, kliknite „Prihvati“.",
   "blockedNoticeServices": "Blokirano bez vaše saglasnosti:",
   "blockedNoticeCookies": "Obrisani kolačići:",
   "blockedNoticeHint": "Funkcije sajta koje ih koriste neće raditi dok ne kliknete „Prihvati“.",
-  "blockedServicesTitle": "Usluge",
-  "blockedCookiesTitle": "Obrisani kolačići",
   "blockedUnknown": "usluga treće strane",
   "blockedServices": {
     "mc.yandex": "Yandex Metrica",

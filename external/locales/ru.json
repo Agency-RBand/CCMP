@@ -49,12 +49,9 @@
     }
   },
   "tabBlocked": "Заблокировано",
-  "blockedIntro": "Пока вы не дали согласие, сайт не загружает сторонние сервисы и удаляет cookie. Из-за этого часть функций может не работать. Чтобы включить их, нажмите «Принять».",
   "blockedNoticeServices": "Заблокировано без вашего согласия:",
   "blockedNoticeCookies": "Удалены cookie:",
   "blockedNoticeHint": "Функции сайта, которые их используют, не работают, пока вы не нажмёте «Принять».",
-  "blockedServicesTitle": "Сервисы",
-  "blockedCookiesTitle": "Удалённые cookie",
   "blockedUnknown": "сторонний сервис",
   "blockedServices": {
     "mc.yandex": "Яндекс Метрика",

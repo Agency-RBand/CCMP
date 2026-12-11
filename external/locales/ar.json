@@ -50,12 +50,9 @@
     }
   },
   "tabBlocked": "محظور",
-  "blockedIntro": "إلى أن تمنح موافقتك، لا يحمّل الموقع خدمات الأطراف الثالثة ويحذف ملفات تعريف الارتباط. لذلك قد لا تعمل بعض الميزات. لتفعيلها، انقر على \"قبول\".",
   "blockedNoticeServices": "تم الحظر دون موافقتك:",
   "blockedNoticeCookies": "تم حذف ملفات تعريف الارتباط:",
   "blockedNoticeHint": "لن تعمل ميزات الموقع التي تعتمد عليها حتى تنقر على \"قبول\".",
-  "blockedServicesTitle": "الخدمات",
-  "blockedCookiesTitle": "ملفات تعريف الارتباط المحذوفة",
   "blockedUnknown": "خدمة تابعة لطرف ثالث",
   "blockedServices": {
     "mc.yandex": "Yandex Metrica",

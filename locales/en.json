@@ -49,12 +49,9 @@
     }
   },
   "tabBlocked": "Blocked",
-  "blockedIntro": "Until you give consent, the site does not load third-party services and deletes cookies. Some features may not work. To enable them, click “Accept”.",
   "blockedNoticeServices": "Blocked without your consent:",
   "blockedNoticeCookies": "Cookies deleted:",
   "blockedNoticeHint": "Site features that rely on them won’t work until you click “Accept”.",
-  "blockedServicesTitle": "Services",
-  "blockedCookiesTitle": "Deleted cookies",
   "blockedUnknown": "third-party service",
   "blockedServices": {
     "mc.yandex": "Yandex Metrica",
