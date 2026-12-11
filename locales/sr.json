@@ -47,5 +47,17 @@
       "title": "Blokirani cookie",
       "description": "Cookie koji su privremeno onemogućeni i neće biti aktivirani dok korisnik ne da izričitu saglasnost za njihovu upotrebu."
     }
+  },
+  "blockedNoticeText": "Blokirano bez saglasnosti za kolačiće:",
+  "blockedUnknown": "usluga treće strane",
+  "blockedServices": {
+    "mc.yandex": "Yandex Metrica",
+    "metrika": "Yandex Metrica",
+    "api-maps.yandex": "Yandex Maps",
+    "yandex.ru/map": "Yandex Maps",
+    "yandex.ru": "Yandex",
+    "gstatic.com": "Google",
+    "an.yandex": "Yandex Ads",
+    "yandex.ru/ads": "Yandex Ads"
   }
 }

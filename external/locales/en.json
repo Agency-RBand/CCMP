@@ -47,5 +47,17 @@
       "title": "Blocked Cookies",
       "description": "Cookies that are temporarily disabled and will not be activated until the user gives explicit consent for their use."
     }
+  },
+  "blockedNoticeText": "Blocked without cookie consent:",
+  "blockedUnknown": "third-party service",
+  "blockedServices": {
+    "mc.yandex": "Yandex Metrica",
+    "metrika": "Yandex Metrica",
+    "api-maps.yandex": "Yandex Maps",
+    "yandex.ru/map": "Yandex Maps",
+    "yandex.ru": "Yandex",
+    "gstatic.com": "Google",
+    "an.yandex": "Yandex Ads",
+    "yandex.ru/ads": "Yandex Ads"
   }
 }
